@@ -1,3 +1,1 @@
-## Description
-
- Just a sample for creating wiki.
+[Description](#description)
