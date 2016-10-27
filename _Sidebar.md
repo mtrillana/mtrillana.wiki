@@ -1,2 +1,2 @@
-- [Description](#description)
-- [Manual](#manual)
+- [Description](https://github.com/mtrillana/mtrillana/wiki/Description)
+- [Manual](https://github.com/mtrillana/mtrillana/wiki/Manual)
