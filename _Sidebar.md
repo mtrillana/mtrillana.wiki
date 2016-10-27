@@ -1,2 +1,3 @@
 - [Description](https://github.com/mtrillana/mtrillana/wiki/Description)
+  - [How to Use](https://github.com/mtrillana/mtrillana/wiki/Description/#how-to-use)
 - [Manual](https://github.com/mtrillana/mtrillana/wiki/Manual)
