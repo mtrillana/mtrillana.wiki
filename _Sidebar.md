@@ -1,1 +1,2 @@
 [Description](#description)
+[Manual](#manual)
